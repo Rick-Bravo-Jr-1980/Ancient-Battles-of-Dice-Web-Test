@@ -1,5 +1,9 @@
 # Ancient Battles of Dice — 2D Proof of Concept
 
+[December 8 player update](web/player-update-2026-12-08-lessons123.md) — approved Lessons 1–3, Miltiades narration, and updated battlefield presentation.
+
+Current web scope: tutorials, Act I and Act II battles, and their eight skirmish armies. Later army artwork remains in local development.
+
 [November 18 player update](web/player-update-2026-11-18-player-scope.md) — player-accessible Act I/II content and a smaller download.
 
 Current web scope: tutorials, Act I and Act II battles, and their eight skirmish armies. Later army artwork remains in local development.
