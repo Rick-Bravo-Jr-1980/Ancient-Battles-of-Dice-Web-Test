@@ -114,10 +114,10 @@ body {
 <script src="local-diagnostics.js"></script>
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":608186304,"index.wasm":38820072},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":615310292,"index.wasm":38820072},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = true;
 /* ABD diagnostics begin */
-window.ABDiagnostics?.configure({"version": "2026-12-16-single-player", "date": "2026-12-16", "package_bytes": 608186304, "wasm_bytes": 38820072});
+window.ABDiagnostics?.configure({"version": "2026-12-22-skirmish", "date": "2026-12-22", "package_bytes": 615310292, "wasm_bytes": 38820072});
 GODOT_CONFIG.onPrintError = function(...args) { window.ABDiagnostics?.godotError(args.join(' ')); console.error(...args); };
 GODOT_CONFIG.onExit = function(code) { window.ABDiagnostics?.finish(code === 0 ? 'normal_exit' : 'engine_exit_error'); };
 /* ABD diagnostics end */
@@ -179,7 +179,7 @@ const engine = new Engine(GODOT_CONFIG);
 	if (missing.length !== 0) {
 		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
 			setStatusMode('notice');
-			setStatusNotice('Preparing browser support. The first game download is about 647 MB.');
+			setStatusNotice('Preparing browser support. The first game download is about 654 MB.');
 			const retryKey = 'godot-isolation-reload';
 			const prepare = async () => {
 				await navigator.serviceWorker.register(GODOT_CONFIG.serviceWorker);

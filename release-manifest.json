@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-16-single-player",
+  "version": "2026-12-22-skirmish",
   "godot": "4.7.2",
-  "pack_bytes": 608186304,
-  "pack_sha256": "f78fed2de5489a218da71c954f7276b1e8e4fa5863c26d99be371d2410cfd446",
+  "pack_bytes": 615310292,
+  "pack_sha256": "596119208d18c289a899f9c180b98313cf080052882e5cc07832bc3effb1ba63",
   "pack_parts": [
     "index.pck.part000",
     "index.pck.part001",
