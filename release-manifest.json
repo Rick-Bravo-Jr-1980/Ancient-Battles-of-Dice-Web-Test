@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-22-skirmish",
+  "version": "2026-12-24-tabletop",
   "godot": "4.7.2",
-  "pack_bytes": 615310292,
-  "pack_sha256": "596119208d18c289a899f9c180b98313cf080052882e5cc07832bc3effb1ba63",
+  "pack_bytes": 615313140,
+  "pack_sha256": "0010d1652a8c7bab2e005fc2b0bf21c5305b39818206b8dd6ec507df2d44026e",
   "pack_parts": [
     "index.pck.part000",
     "index.pck.part001",

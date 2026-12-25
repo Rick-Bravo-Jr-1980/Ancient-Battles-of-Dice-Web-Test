@@ -1,5 +1,7 @@
 # Ancient Battles of Dice — 2D Proof of Concept
 
+[December 24 player update](web/player-update-2026-12-24-tabletop.md) — 15 mm tabletop figures, persistent bases and updated camera guidance.
+
 [December 22 player update](web/player-update-2026-12-22-skirmish.md) — Skirmish setup, terrain training and the Council of War walkthrough.
 
 [December 16 player update](web/player-update-2026-12-16-single-player.md) — Lessons 4 and 5, new battlefield scenery, visibility and camera controls.
